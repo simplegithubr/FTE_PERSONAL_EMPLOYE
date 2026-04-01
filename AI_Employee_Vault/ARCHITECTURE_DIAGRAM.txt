@@ -1,0 +1,170 @@
+```
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    GOLD TIER - AI EMPLOYEE ARCHITECTURE                      ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         LAYER 1: PERCEPTION (Watchers)                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+    ┌──────────┐   ┌──────────┐   ┌──────────┐   ┌──────────┐   ┌──────────┐
+    │  Gmail   │   │  File    │   │ LinkedIn │   │ Facebook │   │Instagram │
+    │ Watcher  │   │ System   │   │ Watcher  │   │ Watcher  │   │ Watcher  │
+    │          │   │ Watcher  │   │          │   │          │   │          │
+    └────┬─────┘   └────┬─────┘   └────┬─────┘   └────┬─────┘   └────┬─────┘
+         │              │              │              │              │
+         │ Monitors     │ Monitors     │ Monitors     │ Monitors     │ Monitors
+         │ Inbox        │ Drop_Folder  │ Messages     │ Notifs       │ Notifs
+         │              │              │              │              │
+         └──────────────┴──────────────┴──────────────┴──────────────┘
+                                       │
+                                       ▼
+                        Creates task files (.md)
+                                       │
+                                       ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    LAYER 2: CENTRAL HUB (Obsidian Vault)                    │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+    ┌─────────────────────────────────────────────────────────────────────┐
+    │  AI_Employee_Vault/                                                 │
+    │                                                                      │
+    │  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐             │
+    │  │ Dashboard.md │  │ Company_     │  │ Business_    │             │
+    │  │ (Status)     │  │ Handbook.md  │  │ Goals.md     │             │
+    │  └──────────────┘  └──────────────┘  └──────────────┘             │
+    │                                                                      │
+    │  ┌────────────────────────────────────────────────────────────┐    │
+    │  │              TASK WORKFLOW                                  │    │
+    │  │                                                              │    │
+    │  │  /Needs_Action/  →  /Plans/  →  /Pending_Approval/        │    │
+    │  │        ▲                               │                    │    │
+    │  │        │                               ▼                    │    │
+    │  │        │                    ┌──────────┴──────────┐        │    │
+    │  │        │                    │  Human Reviews      │        │    │
+    │  │        │                    │  Moves to:          │        │    │
+    │  │        │                    │  /Approved/ OR      │        │    │
+    │  │        │                    │  /Rejected/         │        │    │
+    │  │        │                    └──────────┬──────────┘        │    │
+    │  │        │                               ▼                    │    │
+    │  │        │                           /Done/                   │    │
+    │  │        │                               │                    │    │
+    │  │        └───────────────────────────────┘                    │    │
+    │  └────────────────────────────────────────────────────────────┘    │
+    │                                                                      │
+    │  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐          │
+    │  │  /Logs/  │  │/Briefings│  │/Accounting│  │/Screenshots│         │
+    │  │  (Audit) │  │  (CEO)   │  │ (Finance) │  │  (Proof)  │         │
+    │  └──────────┘  └──────────┘  └──────────┘  └──────────┘          │
+    └─────────────────────────────────────────────────────────────────────┘
+                                       │
+                                       ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                    LAYER 3: REASONING (Claude Code + Skills)                │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+    ┌──────────────────────────────────────────────────────────────────┐
+    │  Claude Code (Sonnet 4.6)                                        │
+    │  ┌────────────────────────────────────────────────────────────┐  │
+    │  │  1. Read task from /Needs_Action/                          │  │
+    │  │  2. Consult Company_Handbook.md (rules)                    │  │
+    │  │  3. Check Business_Goals.md (context)                      │  │
+    │  │  4. Create execution plan in /Plans/                       │  │
+    │  │  5. Determine if approval needed                           │  │
+    │  │  6. Execute via Agent Skills or request approval           │  │
+    │  │  7. Log results to /Logs/                                  │  │
+    │  │  8. Move task to /Done/                                    │  │
+    │  │  9. Update Dashboard.md                                    │  │
+    │  └────────────────────────────────────────────────────────────┘  │
+    └──────────────────────────────────────────────────────────────────┘
+                                       │
+                                       ▼
+    ┌──────────────────────────────────────────────────────────────────┐
+    │  Agent Skills (12 Skills)                                        │
+    │  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐          │
+    │  │ facebook-    │  │ instagram-   │  │ linkedin-    │          │
+    │  │ poster       │  │ poster       │  │ poster       │          │
+    │  └──────────────┘  └──────────────┘  └──────────────┘          │
+    │  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐          │
+    │  │ gmail-       │  │ ceo-         │  │ orchestrator │          │
+    │  │ watcher      │  │ briefing     │  │              │          │
+    │  └──────────────┘  └──────────────┘  └──────────────┘          │
+    │  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐          │
+    │  │ ralph-loop   │  │ odoo-        │  │ filesystem-  │          │
+    │  │              │  │ integration  │  │ watcher      │          │
+    │  └──────────────┘  └──────────────┘  └──────────────┘          │
+    └──────────────────────────────────────────────────────────────────┘
+                                       │
+                                       ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                      LAYER 4: ACTION (MCP Servers)                          │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+    ┌──────────────┐         ┌──────────────┐         ┌──────────────┐
+    │  Email MCP   │         │  Odoo MCP    │         │ Playwright   │
+    │  (Gmail API) │         │ (JSON-RPC)   │         │ (Browser)    │
+    └──────┬───────┘         └──────┬───────┘         └──────┬───────┘
+           │                        │                        │
+           │ Send emails            │ Create invoices        │ Automate
+           │ Draft replies          │ Track expenses         │ social posts
+           │                        │ Generate reports       │
+           │                        │                        │
+           └────────────────────────┴────────────────────────┘
+                                    │
+                                    ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                        LAYER 5: EXTERNAL WORLD                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+    ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐
+    │  Gmail   │  │ LinkedIn │  │ Facebook │  │Instagram │  │   Odoo   │
+    │  Inbox   │  │  Posts   │  │  Posts   │  │  Posts   │  │Accounting│
+    └──────────┘  └──────────┘  └──────────┘  └──────────┘  └──────────┘
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                           KEY FEATURES                                       ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+✓ Cross-Domain Integration    - Personal + Business + Social Media
+✓ Human-in-the-Loop (HITL)    - Approval workflow for sensitive actions
+✓ Comprehensive Audit Logging - Every action logged with timestamp
+✓ Autonomous Task Completion  - Ralph Wiggum loop for multi-step tasks
+✓ Business Intelligence       - Weekly CEO Briefing with metrics
+✓ Accounting Integration      - Odoo for invoicing and financial tracking
+✓ Error Recovery              - Graceful degradation and retry logic
+✓ 24/7 Operation              - Continuous monitoring and processing
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        EXAMPLE WORKFLOW                                      ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+1. EMAIL ARRIVES → Gmail Watcher detects → Creates task in /Needs_Action/
+
+2. CLAUDE READS TASK → Checks if sender is known contact
+   - Known: Auto-draft reply, send via Email MCP
+   - Unknown: Create draft in /Pending_Approval/
+
+3. HUMAN APPROVES → Moves file to /Approved/
+
+4. ORCHESTRATOR EXECUTES → Sends email via MCP → Logs to /Logs/
+
+5. TASK COMPLETE → Moves to /Done/ → Dashboard updated
+
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                      GOLD TIER ACHIEVEMENTS                                  ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+✓ 5 Watchers (Gmail, File System, LinkedIn, Facebook, Instagram)
+✓ 2 MCP Servers (Email, Odoo)
+✓ 12 Agent Skills (All AI functionality)
+✓ Odoo Community Edition (Self-hosted accounting)
+✓ CEO Briefing Generator (Weekly business audit)
+✓ Ralph Wiggum Loop (Autonomous multi-step completion)
+✓ Comprehensive audit logging (JSON format)
+✓ Error recovery and graceful degradation
+✓ Scheduled task execution (Task Scheduler)
+✓ Human-in-the-loop approval workflow
+```

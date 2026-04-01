@@ -1,0 +1,231 @@
+# ========================================
+# Personal AI Employee - .gitignore
+# ========================================
+
+# ============ SENSITIVE FILES ============
+# Environment Variables & Secrets
+.env
+.env.*
+*.env
+.env.local
+.env.production
+.env.development
+
+# API Keys & Credentials
+*credentials*.json
+*client_secret*.json
+*token*.json
+*api_key*.txt
+*secret*.txt
+
+# OAuth Tokens
+token.json
+token_sender.json
+token_watcher.json
+
+# ============ BROWSER SESSIONS ============
+# Playwright/Puppeteer Sessions (contain login data)
+facebook_session/
+instagram_session/
+instagram_session_new/
+linkedin_session/
+twitter_session/
+whatsapp_session/
+*_session/
+
+# Browser profiles
+*.profile/
+user_data/
+
+# ============ PYTHON ============
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# ============ NODE.JS ============
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+
+# ============ LOGS & DATABASES ============
+# Log files
+*.log
+logs/
+*.log.*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# ============ OBSIDIAN VAULT ============
+# Vault workspace (personal settings)
+AI_Employee_Vault/.obsidian/workspace*
+AI_Employee_Vault/.trash/
+
+# Processed notifications tracking
+.processed_notifications.json
+.processed_facebook_notifications.json
+.processed_instagram_notifications.json
+
+# ============ TEMPORARY FILES ============
+# Screenshots & Debug
+debug_screenshots/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Task states
+.task_states/
+
+# ============ BACKUP & OLD FILES ============
+# Backup folders
+old_unused_files/
+backup/
+backups/
+*.backup
+*.bak
+*.old
+
+# ============ ODOO ============
+# Odoo data
+odoo_data/
+odoo_backups/
+
+# ============ MCP SERVERS ============
+# MCP server node_modules
+mcp_servers/*/node_modules/
+mcp_servers/*/.env
+
+# ============ SYSTEM FILES ============
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ============ IDE & EDITORS ============
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ============ TESTING ============
+# Test outputs
+test_output/
+test_results/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ============ PERSONAL DATA ============
+# Personal information
+personal_data/
+private/
+confidential/
+
+# Email data
+emails/
+inbox/
+
+# Financial data
+transactions/
+bank_data/
+
+# ============ MISCELLANEOUS ============
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# pyenv
+.python-version
+
+# Certificates
+*.pem
+*.key
+*.crt
+*.cer
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ============ KEEP THESE ============
+# Force include important files
+!README.md
+!requirements.txt
+!package.json
+!.env.example
+!docs/
+!.claude/
+
+# ============ PROJECT SPECIFIC ============
+# Session data
+*.session
+*.session.json
+
+# PID files
+*.pid
+
+# Lock files
+*.lock

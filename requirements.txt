@@ -1,0 +1,26 @@
+# Python dependencies for AI Employee - Gold Tier
+
+# Core dependencies
+watchdog==4.0.0          # File system monitoring
+python-dotenv==1.0.0     # Environment variable management
+
+# Gmail API
+google-auth==2.27.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.116.0
+
+# Browser automation (LinkedIn, Facebook)
+playwright==1.41.0
+
+# HTTP requests
+requests==2.31.0
+
+# Scheduling
+schedule==1.2.0
+
+# JSON handling
+python-dateutil==2.8.2
+
+# Odoo integration (via MCP - Node.js)
+# Install separately: cd mcp_servers/odoo_mcp && npm install

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "odoo-accounting": {
+      "command": "python",
+      "args": [
+        "E:\\Personal AI Employee Hackathon 0\\odoo_mcp_server.py"
+      ],
+      "env": {
+        "ODOO_URL": "http://localhost:8069",
+        "ODOO_DB": "ai_employee_db",
+        "ODOO_USERNAME": "${ODOO_USERNAME}",
+        "ODOO_PASSWORD": "${ODOO_PASSWORD}",
+        "VAULT_PATH": "E:\\Personal AI Employee Hackathon 0\\AI_Employee_Vault"
+      },
+      "description": "Odoo Community Edition accounting integration via JSON-RPC API"
+    }
+  }
+}

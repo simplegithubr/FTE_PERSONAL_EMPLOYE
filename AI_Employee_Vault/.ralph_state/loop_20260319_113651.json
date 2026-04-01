@@ -1,0 +1,12 @@
+{
+  "loop_id": "20260319_113651",
+  "task_prompt": "Generate a weekly business report",
+  "completion_promise": null,
+  "max_iterations": 3,
+  "current_iteration": 0,
+  "check_interval": 30,
+  "status": "active",
+  "started": "2026-03-19T11:36:51.378845",
+  "last_check": null,
+  "completion_method": "file_movement"
+}

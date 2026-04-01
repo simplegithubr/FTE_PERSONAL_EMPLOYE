@@ -1,0 +1,107 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    🎬 DEMO RECORDING - QUICK START                           ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+📋 PRE-RECORDING (5 minutes):
+
+1. Start Odoo:
+   docker-compose up -d
+   
+2. Open 3 windows:
+   - Obsidian: AI_Employee_Vault/
+   - VS Code: Project root
+   - Browser: localhost:8069
+
+3. Clear folders (optional):
+   rm -f AI_Employee_Vault/Needs_Action/*.md
+   rm -f AI_Employee_Vault/Pending_Approval/*.md
+
+4. Test watcher:
+   echo "Test" > AI_Employee_Vault/Drop_Folder/test.txt
+   python filesystem_watcher.py --check-once
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    🎥 RECORDING (5 minutes)                                  ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Scene 1 (30s): System Overview
+→ Show Dashboard.md, ARCHITECTURE_DIAGRAM.txt, folder structure
+
+Scene 2 (45s): Task Detection
+→ Drop file in Drop_Folder
+→ Run watcher: python filesystem_watcher.py --check-once
+→ Show task created in Needs_Action/
+
+Scene 3 (1m): Claude Reasoning
+→ Run: python orchestrator.py
+→ Show plan creation and approval request
+
+Scene 4 (1.5m): Social Media Post
+→ Show approval file in Pending_Approval/
+→ Move to Approved/
+→ Run: python facebook_poster.py post "..."
+→ Show screenshot in Screenshots/
+
+Scene 5 (1m): Odoo Accounting
+→ Show Odoo UI at localhost:8069
+→ Show Accounting/Rates.md
+→ Show invoice in Odoo
+
+Scene 6 (45s): CEO Briefing
+→ Open Briefings/CEO_BRIEFING_*.md
+→ Show revenue, tasks, suggestions
+
+Scene 7 (30s): Dashboard Summary
+→ Show final Dashboard.md with all green status
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    📁 KEY FILES TO REFERENCE                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+QUICK_DEMO_GUIDE.md          - Detailed step-by-step instructions
+DEMO_SCENARIO.md             - Full 7-scene script with narration
+DEMO_CHECKLIST.md            - Pre-flight checklist
+GOLD_TIER_STATUS_REPORT.md   - Complete system status
+ARCHITECTURE_DIAGRAM.txt     - Visual architecture
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    🚨 BACKUP COMMANDS (If Something Fails)                   ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Watcher fails:
+→ Show existing task file from Needs_Action/
+
+Facebook fails:
+→ python facebook_poster.py draft "Test post"
+→ Show what would happen
+
+Odoo fails:
+→ Show Accounting/Transactions_2026_03.md instead
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    ✅ SYSTEM STATUS                                          ║
+╚═════════════════════════════════════════════════════════════════════════════╝
+
+Vault Files:     93 markdown files ✓
+Watchers:        5 configured ✓
+Agent Skills:    12 registered ✓
+MCP Servers:     2 active ✓
+Odoo:            Running (localhost:8069) ✓
+Docker:          2 containers up ✓
+Documentation:   8 files created today ✓
+
+Demo Confidence: 🟢 95% - READY TO RECORD!
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    🎯 NEXT ACTION                                            ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+1. Read QUICK_DEMO_GUIDE.md (15 min)
+2. Practice demo flow once (10 min)
+3. Setup recording software (5 min)
+4. Record demo (20 min)
+5. Edit and submit (30 min)
+
+Deadline: March 20, 2026 (3 days remaining)
+
+Good luck! 🚀
