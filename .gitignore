@@ -25,6 +25,7 @@ token_watcher.json
 
 # ============ BROWSER SESSIONS ============
 # Playwright/Puppeteer Sessions (contain login data)
+session/
 facebook_session/
 instagram_session/
 instagram_session_new/
