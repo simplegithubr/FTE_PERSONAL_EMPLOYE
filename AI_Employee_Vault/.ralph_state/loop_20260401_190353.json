@@ -1,0 +1,12 @@
+{
+  "loop_id": "20260401_190353",
+  "task_prompt": "Count 1 to 5 then output COMPLETE",
+  "completion_promise": "COMPLETE",
+  "max_iterations": 5,
+  "current_iteration": 0,
+  "check_interval": 30,
+  "status": "active",
+  "started": "2026-04-01T19:03:53.539102",
+  "last_check": null,
+  "completion_method": "promise"
+}

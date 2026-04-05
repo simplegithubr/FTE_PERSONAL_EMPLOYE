@@ -1,0 +1,13 @@
+{
+  "loop_id": "20260401_185012",
+  "task_prompt": "\n        Simple test task:\n        1. Count from 1 to 3\n        2. Output: <promise>TEST_COMPLETE</promise>\n        ",
+  "completion_promise": "TEST_COMPLETE",
+  "max_iterations": 5,
+  "current_iteration": 1,
+  "check_interval": 30,
+  "status": "completed",
+  "started": "2026-04-01T18:50:12.706958",
+  "last_check": "2026-04-01T18:50:12.778104",
+  "completion_method": "promise",
+  "completed": "2026-04-01T18:50:12.778122"
+}

@@ -1,0 +1,12 @@
+{
+  "loop_id": "20260401_184801",
+  "task_prompt": "Follow up on 3 pending invoices via email",
+  "completion_promise": "FOLLOWUPS_SENT",
+  "max_iterations": 10,
+  "current_iteration": 0,
+  "check_interval": 30,
+  "status": "active",
+  "started": "2026-04-01T18:48:01.543810",
+  "last_check": null,
+  "completion_method": "promise"
+}

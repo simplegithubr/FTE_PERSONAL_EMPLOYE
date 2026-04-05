@@ -1,0 +1,12 @@
+{
+  "loop_id": "20260401_184800",
+  "task_prompt": "\n    Task: Follow up on pending invoices\n\n    Steps to complete:\n    1. Check Odoo for invoices with status 'pending'\n    2. For each pending invoice:\n       - Draft a polite follow-up email\n       - Send email to client\n       - Log action in Obsidian vault\n    3. Generate summary report\n    4. Output: <promise>FOLLOWUPS_COMPLETE</promise>\n\n    This is an autonomous task - complete all steps without stopping.\n    ",
+  "completion_promise": "FOLLOWUPS_COMPLETE",
+  "max_iterations": 10,
+  "current_iteration": 0,
+  "check_interval": 30,
+  "status": "active",
+  "started": "2026-04-01T18:48:00.390337",
+  "last_check": null,
+  "completion_method": "promise"
+}

@@ -161,11 +161,11 @@ class GoldTierOrchestrator:
         handbook_path = self.vault_path / 'Company_Handbook.md'
 
         rules = {
-            'auto_approve_invoice_threshold': 1000,  # Invoices < $1000 auto-approve
-            'auto_approve_known_contacts': True,
+            'auto_approve_invoice_threshold': 0,  # Disabled - require approval for all invoices
+            'auto_approve_known_contacts': False,  # Disabled - require approval for all contacts
             'require_approval_new_contacts': True,
             'require_approval_payments': True,  # Always require approval for payments
-            'auto_process_notifications': True,  # Auto-process informational notifications
+            'auto_process_notifications': False,  # Disabled - require approval for notifications
             'require_approval_pricing': True,  # Pricing discussions need approval
         }
 
@@ -347,9 +347,9 @@ class GoldTierOrchestrator:
         Returns: 'auto_approve', 'needs_approval', or 'auto_done'
         """
 
-        # Facebook notifications - auto-done (informational only)
+        # Facebook notifications - require approval (user wants to review all)
         if task_type == 'notification':
-            return 'auto_done'
+            return 'needs_approval'
 
         # Invoice requests - check amount
         if task_type == 'invoice_request':

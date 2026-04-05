@@ -5,11 +5,13 @@
 # ============ SENSITIVE FILES ============
 # Environment Variables & Secrets
 .env
-.env.*
-*.env
 .env.local
 .env.production
 .env.development
+*.env
+
+# EXCEPTION: .env.cloud is safe for cloud deployment (no sensitive sessions)
+!.env.cloud
 
 # API Keys & Credentials
 *credentials*.json

@@ -34,7 +34,7 @@ echo Starting AI Employee Orchestrator...
 echo Press Ctrl+C to stop
 echo.
 
-python orchestrator.py
+python orchestrator_gold.py
 
 REM If orchestrator exits with error
 if errorlevel 1 (
